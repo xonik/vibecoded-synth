@@ -1,0 +1,24 @@
+.volume-knob {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.volume-knob h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.volume-value {
+  color: #4a9eff;
+  font-size: 14px;
+  font-family: monospace;
+}
+

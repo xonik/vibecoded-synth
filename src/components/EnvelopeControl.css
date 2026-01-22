@@ -1,0 +1,43 @@
+.envelope-control {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope-control h3 {
+  margin: 0 0 16px 0;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.envelope-knobs {
+  display: flex;
+  gap: 16px;
+}
+
+.envelope-knob {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.knob-label {
+  color: #aaa;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.knob-value {
+  color: #4a9eff;
+  font-size: 11px;
+  font-family: monospace;
+  min-width: 40px;
+  text-align: center;
+}
+

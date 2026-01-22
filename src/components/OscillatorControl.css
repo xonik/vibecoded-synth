@@ -1,0 +1,162 @@
+.oscillator-control {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.oscillator-control h3 {
+  margin: 0 0 16px 0;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.osc-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #444;
+  width: 100%;
+}
+
+.osc-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.section-label {
+  color: #888;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.waveform-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.waveform-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #444;
+  border: 2px solid #555;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.waveform-btn:hover {
+  background: #555;
+  border-color: #666;
+}
+
+.waveform-btn.active {
+  background: #4a9eff;
+  border-color: #6ab0ff;
+}
+
+.wf-icon {
+  font-size: 18px;
+  color: #fff;
+}
+
+.supersaw-knob,
+.mix-knob {
+  display: flex;
+  justify-content: center;
+}
+
+.osc-knob {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.osc-knob .knob-label {
+  color: #aaa;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.osc-knob .knob-value {
+  font-size: 11px;
+  font-family: monospace;
+  min-width: 40px;
+  text-align: center;
+}
+
+.mix-section {
+  padding-top: 12px;
+}
+
+.mix-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 70px;
+  margin-top: 4px;
+}
+
+.mix-labels span {
+  font-size: 9px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+/* Frequency display */
+.freq-display {
+  margin-top: 12px;
+  padding: 8px;
+  background: #1a1a1a;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.freq-title {
+  display: block;
+  color: #666;
+  font-size: 9px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.freq-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+}
+
+.freq-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3px 6px;
+  background: #2a2a2a;
+  border-radius: 4px;
+  min-width: 48px;
+}
+
+.freq-hz {
+  color: #a855f7;
+  font-size: 10px;
+  font-family: monospace;
+}
+
+.freq-offset {
+  color: #666;
+  font-size: 8px;
+  font-family: monospace;
+}
+

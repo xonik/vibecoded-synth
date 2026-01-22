@@ -1,0 +1,61 @@
+.waveform-selector {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.waveform-selector h3 {
+  margin: 0 0 16px 0;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.waveform-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.waveform-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  background: #444;
+  border: 2px solid #555;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 70px;
+}
+
+.waveform-button:hover {
+  background: #555;
+  border-color: #666;
+}
+
+.waveform-button.active {
+  background: #4a9eff;
+  border-color: #6ab0ff;
+}
+
+.waveform-icon {
+  font-size: 24px;
+  color: #fff;
+}
+
+.waveform-label {
+  font-size: 11px;
+  color: #ccc;
+  text-transform: uppercase;
+}
+
+.waveform-button.active .waveform-label {
+  color: #fff;
+}
+

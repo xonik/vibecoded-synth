@@ -1,0 +1,65 @@
+.filter-control {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.filter-control h3 {
+  margin: 0 0 16px 0;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.filter-main-knobs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.filter-knob {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.filter-knob .knob-label {
+  color: #aaa;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.filter-knob .knob-value {
+  color: #ff9f4a;
+  font-size: 11px;
+  font-family: monospace;
+  min-width: 40px;
+  text-align: center;
+}
+
+.filter-envelope {
+  border-top: 1px solid #444;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope-label {
+  color: #888;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.filter-envelope-knobs {
+  display: flex;
+  gap: 12px;
+}
+
